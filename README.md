@@ -2,6 +2,10 @@
 
 Frontend cho catalog nội thất 10.000 sản phẩm, trình xem 360° và theo dõi job chạy lâu, xây trên mock backend của Phiro.
 
+**Demo trực tuyến:** https://phiro-dangphamv.onrender.com
+
+> Demo chạy trên gói free của Render: sau 15 phút không dùng, service sẽ ngủ, nên lần mở đầu có thể mất khoảng 1 phút. Job lưu trong bộ nhớ của API nên mất khi service ngủ; trang Jobs khi đó hiện chúng là "Unknown". Demo build từ nhánh `deploy` (bằng `main` cộng thư viện ảnh và `render.yaml`).
+
 | Catalog | Trình xem 360° | Job |
 | --- | --- | --- |
 | ![Catalog](docs/screenshots/catalog-desktop.jpg) | ![Product](docs/screenshots/product-desktop.jpg) | ![Jobs](docs/screenshots/jobs-desktop.jpg) |
