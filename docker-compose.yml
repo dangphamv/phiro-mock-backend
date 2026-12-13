@@ -10,3 +10,11 @@ services:
       interval: 10s
       timeout: 3s
       retries: 3
+
+  web:
+    build: ./frontend
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
