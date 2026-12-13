@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/fraunces';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Fraunces Variable', ui-serif, Georgia, serif;
+
+  --color-canvas: #f6f3ee;
+  --color-surface: #ffffff;
+  --color-sand: #ece6dc;
+  --color-line: #ddd5c8;
+  --color-ink: #1f1c19;
+  --color-muted: #5f574f;
+  --color-walnut: #5c3b24;
+  --color-walnut-600: #7a4f30;
+  --color-walnut-50: #f3ebe3;
+  --color-sage: #4f6b55;
+  --color-sage-50: #e8efe9;
+  --color-ochre: #8a5a12;
+  --color-ochre-50: #f7eedd;
+  --color-clay: #a4442f;
+  --color-clay-50: #f6e5e0;
+}
+
+@layer base {
+  html {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-walnut);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility skeleton {
+  background: linear-gradient(90deg, var(--color-sand) 0%, #f3eee6 50%, var(--color-sand) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}

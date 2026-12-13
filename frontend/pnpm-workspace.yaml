@@ -1,0 +1,5 @@
+packages:
+  - .
+overrides:
+  tldts: 7.6.7
+  tldts-core: 7.6.7
