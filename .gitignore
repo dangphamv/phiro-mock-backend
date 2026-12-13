@@ -224,7 +224,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 # Image library (download separately, see README)
-/assets/
 
 # The Python template above ignores every lib/ folder; keep the frontend's.
 !frontend/**/lib/

@@ -11,6 +11,8 @@ COPY pyproject.toml uv.lock .python-version ./
 RUN uv sync --frozen --no-dev
 
 COPY app ./app
+# Deploy branch only: bake the image library into the image (no volume on the host).
+COPY assets ./assets
 
 EXPOSE 8000
 # Exactly one worker: export jobs live in memory.

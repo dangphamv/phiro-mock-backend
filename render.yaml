@@ -1,0 +1,27 @@
+# Render Blueprint for the public demo. Deploys the `deploy` branch (main + the image library).
+services:
+  - type: web
+    name: phiro-api-dangphamv
+    runtime: docker
+    plan: free
+    branch: deploy
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"
+
+  - type: web
+    name: phiro-dangphamv
+    runtime: docker
+    plan: free
+    branch: deploy
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    envVars:
+      - key: PORT
+        value: "80"
+      # Free services cannot receive private-network traffic, so go through the API's public URL.
+      - key: API_UPSTREAM
+        value: https://phiro-api-dangphamv.onrender.com

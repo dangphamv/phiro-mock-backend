@@ -1,0 +1,5224 @@
+{
+  "images": [
+    {
+      "file": "stella_v0001.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0002.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0003.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0004.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0005.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0006.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0007.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0008.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0009.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0010.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0011.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0012.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0013.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0014.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0015.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0016.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0017.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0018.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0019.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0020.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0021.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0022.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0023.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0024.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0025.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0026.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0027.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0028.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0029.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0030.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0031.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0032.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0033.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0034.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0035.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0036.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0037.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0038.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0039.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0040.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0041.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0042.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0043.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0044.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0045.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0046.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0047.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0048.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0049.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0050.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0051.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0052.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0053.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0054.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0055.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0056.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0057.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0058.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0059.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0060.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0061.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0062.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0063.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0064.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0065.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0066.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0067.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0068.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0069.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0070.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0071.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0072.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0073.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0074.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0075.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0076.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0077.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0078.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0079.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0080.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0081.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0082.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0083.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0084.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0085.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0086.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0087.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0088.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0089.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0090.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0091.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0092.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0093.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0094.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0095.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0096.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0097.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0098.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0099.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0100.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0101.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0102.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0103.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0104.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0105.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0106.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0107.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0108.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0109.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0110.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0111.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0112.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0113.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0114.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0115.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0116.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0117.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0118.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0119.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0120.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0121.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0122.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0123.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0124.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0125.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0126.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0127.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0128.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0129.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0130.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0131.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0132.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0133.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0134.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0135.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0136.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0137.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0138.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0139.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0140.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0141.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0142.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0143.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0144.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0145.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0146.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0147.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0148.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0149.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0150.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0151.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0152.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0153.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0154.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0155.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0156.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0157.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0158.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0159.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0160.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0161.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0162.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0163.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0164.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0165.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0166.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0167.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0168.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0169.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0170.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0171.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0172.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0173.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0174.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0175.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0176.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0177.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0178.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0179.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0180.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0181.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0182.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0183.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0184.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0185.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0186.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0187.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0188.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0189.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0190.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0191.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0192.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0193.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0194.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0195.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0196.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0197.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0198.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0199.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0200.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0201.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0202.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0203.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0204.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0205.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0206.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0207.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0208.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0209.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0210.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0211.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0212.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0213.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0214.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0215.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0216.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0217.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0218.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0219.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0220.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0221.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0222.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0223.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0224.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0225.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0226.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0227.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0228.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0229.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0230.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0231.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0232.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0233.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0234.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0235.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0236.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0237.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0238.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0239.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0240.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0241.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0242.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0243.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0244.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0245.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0246.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0247.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0248.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0249.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0250.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0251.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0252.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0253.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0254.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0255.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0256.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0257.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0258.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0259.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0260.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0261.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0262.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0263.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0264.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0265.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0266.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0267.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0268.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0269.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0270.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0271.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0272.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0273.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0274.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0275.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0276.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0277.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0278.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0279.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0280.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0281.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0282.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0283.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0284.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0285.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0286.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0287.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0288.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0289.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0290.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0291.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0292.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0293.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0294.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0295.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0296.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0297.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0298.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0299.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0300.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0301.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0302.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0303.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0304.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0305.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0306.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0307.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0308.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0309.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0310.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0311.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0312.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0313.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0314.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0315.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0316.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0317.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0318.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0319.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0320.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0321.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0322.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0323.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0324.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0325.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0326.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0327.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0328.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0329.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0330.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0331.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0332.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0333.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0334.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0335.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0336.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0337.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0338.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0339.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0340.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0341.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0342.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0343.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0344.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0345.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0346.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0347.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0348.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0349.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0350.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0351.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0352.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0353.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0354.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0355.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0356.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0357.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0358.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0359.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0360.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0361.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0362.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0363.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0364.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0365.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0366.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0367.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0368.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0369.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0370.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0371.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0372.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0373.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0374.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0375.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0376.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0377.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0378.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0379.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0380.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0381.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0382.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0383.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0384.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0385.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0386.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0387.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0388.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0389.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0390.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0391.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0392.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0393.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0394.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0395.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0396.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0397.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0398.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0399.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0400.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0401.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0402.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0403.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0404.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0405.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0406.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0407.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0408.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0409.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0410.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0411.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0412.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0413.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0414.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0415.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0416.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0417.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0418.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0419.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0420.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0421.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0422.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0423.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0424.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0425.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0426.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0427.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0428.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0429.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0430.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0431.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0432.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0433.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0434.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0435.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0436.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0437.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0438.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0439.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0440.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0441.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0442.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0443.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0444.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0445.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0446.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0447.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0448.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0449.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0450.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0451.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0452.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0453.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0454.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0455.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0456.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0457.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0458.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0459.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0460.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0461.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0462.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0463.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0464.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0465.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0466.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0467.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0468.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0469.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0470.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0471.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0472.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0473.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0474.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0475.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0476.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0477.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0478.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0479.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0480.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0481.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0482.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0483.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0484.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0485.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0486.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0487.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0488.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0489.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0490.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0491.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0492.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0493.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0494.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0495.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0496.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0497.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0498.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0499.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0500.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0501.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0502.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0503.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0504.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0505.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0506.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0507.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0508.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0509.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0510.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0511.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0512.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0513.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0514.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0515.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0516.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0517.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0518.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0519.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0520.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0521.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0522.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0523.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0524.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0525.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0526.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0527.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0528.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0529.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0530.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0531.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0532.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0533.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0534.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0535.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0536.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0537.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0538.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0539.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0540.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0541.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0542.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0543.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0544.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0545.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0546.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0547.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0548.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0549.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0550.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0551.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0552.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0553.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0554.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0555.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0556.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0557.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0558.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0559.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0560.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0561.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0562.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0563.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0564.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0565.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0566.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0567.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0568.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0569.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0570.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0571.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0572.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0573.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0574.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0575.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0576.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0577.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0578.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0579.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0580.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0581.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0582.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0583.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0584.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0585.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0586.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0587.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0588.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0589.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0590.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0591.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0592.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0593.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0594.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0595.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0596.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0597.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0598.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0599.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0600.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0601.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0602.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0603.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0604.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0605.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0606.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0607.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0608.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0609.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0610.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0611.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0612.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0613.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0614.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0615.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0616.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0617.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0618.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0619.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0620.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0621.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0622.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0623.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0624.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0625.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0626.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0627.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0628.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0629.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0630.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0631.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0632.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0633.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0634.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0635.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0636.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0637.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0638.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0639.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0640.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0641.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0642.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0643.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0644.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0645.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0646.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0647.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0648.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0649.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0650.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0651.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0652.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0653.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0654.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0655.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0656.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0657.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0658.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0659.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0660.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0661.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0662.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0663.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0664.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0665.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0666.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0667.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0668.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0669.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0670.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0671.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0672.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0673.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0674.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0675.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0676.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0677.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0678.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0679.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0680.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0681.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0682.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0683.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0684.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0685.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0686.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0687.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0688.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0689.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0690.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0691.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0692.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0693.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0694.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0695.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0696.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0697.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0698.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0699.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0700.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0701.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0702.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0703.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0704.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0705.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0706.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0707.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0708.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0709.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0710.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0711.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0712.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0713.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0714.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0715.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0716.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0717.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0718.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0719.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0720.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0721.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0722.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0723.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0724.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0725.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0726.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0727.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0728.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0729.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0730.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0731.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0732.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0733.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0734.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0735.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0736.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0737.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0738.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0739.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0740.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0741.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0742.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0743.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0744.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0745.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0746.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0747.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0748.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0749.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0750.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0751.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0752.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0753.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0754.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0755.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0756.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0757.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0758.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0759.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0760.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0761.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0762.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0763.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0764.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0765.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0766.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0767.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0768.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0769.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0770.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0771.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0772.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0773.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0774.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0775.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0776.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0777.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0778.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0779.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0780.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0781.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0782.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0783.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0784.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0785.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0786.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0787.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0788.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0789.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0790.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0791.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0792.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0793.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0794.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0795.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0796.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0797.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0798.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0799.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0800.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0801.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0802.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0803.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0804.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0805.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0806.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0807.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0808.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0809.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0810.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0811.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0812.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0813.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0814.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0815.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0816.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0817.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0818.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0819.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0820.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0821.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0822.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0823.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0824.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0825.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0826.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0827.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0828.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0829.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0830.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0831.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0832.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0833.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0834.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0835.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0836.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0837.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0838.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0839.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0840.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0841.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0842.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0843.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0844.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0845.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0846.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0847.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0848.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0849.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0850.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0851.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0852.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0853.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0854.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0855.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0856.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0857.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0858.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0859.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0860.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0861.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0862.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0863.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0864.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0865.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0866.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0867.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0868.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0869.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0870.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0871.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0872.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0873.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0874.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0875.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0876.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0877.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0878.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0879.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0880.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0881.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0882.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0883.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0884.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0885.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0886.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0887.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0888.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0889.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0890.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0891.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0892.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0893.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0894.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0895.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0896.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0897.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0898.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0899.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0900.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0901.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0902.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0903.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0904.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0905.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0906.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0907.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0908.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0909.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0910.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0911.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0912.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0913.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0914.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0915.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0916.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0917.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0918.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0919.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0920.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0921.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0922.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0923.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0924.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0925.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0926.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0927.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0928.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0929.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0930.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0931.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0932.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0933.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0934.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0935.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0936.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0937.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0938.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0939.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0940.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0941.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0942.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0943.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0944.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0945.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0946.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0947.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0948.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0949.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0950.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0951.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0952.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0953.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0954.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0955.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0956.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0957.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0958.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0959.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0960.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0961.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0962.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0963.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0964.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0965.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0966.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0967.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0968.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0969.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0970.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0971.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0972.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0973.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0974.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0975.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0976.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0977.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0978.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0979.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0980.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0981.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0982.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0983.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0984.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0985.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0986.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0987.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0988.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0989.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0990.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0991.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0992.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0993.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0994.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0995.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0996.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0997.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0998.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v0999.png",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "file": "stella_v1000.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "products": {
+    "1": [
+      {
+        "index": 0,
+        "file": "1/2617_SofabordA41000-01_Walnut_00.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 1,
+        "file": "1/2617_SofabordA41000-01_Walnut_01.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 2,
+        "file": "1/2617_SofabordA41000-01_Walnut_02.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 3,
+        "file": "1/2617_SofabordA41000-01_Walnut_03.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 4,
+        "file": "1/2617_SofabordA41000-01_Walnut_04.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 5,
+        "file": "1/2617_SofabordA41000-01_Walnut_05.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 6,
+        "file": "1/2617_SofabordA41000-01_Walnut_06.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 7,
+        "file": "1/2617_SofabordA41000-01_Walnut_07.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 8,
+        "file": "1/2617_SofabordA41000-01_Walnut_08.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 9,
+        "file": "1/2617_SofabordA41000-01_Walnut_09.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 10,
+        "file": "1/2617_SofabordA41000-01_Walnut_10.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 11,
+        "file": "1/2617_SofabordA41000-01_Walnut_11.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 12,
+        "file": "1/2617_SofabordA41000-01_Walnut_12.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 13,
+        "file": "1/2617_SofabordA41000-01_Walnut_13.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 14,
+        "file": "1/2617_SofabordA41000-01_Walnut_14.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 15,
+        "file": "1/2617_SofabordA41000-01_Walnut_15.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 16,
+        "file": "1/2617_SofabordA41000-01_Walnut_16.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 17,
+        "file": "1/2617_SofabordA41000-01_Walnut_17.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 18,
+        "file": "1/2617_SofabordA41000-01_Walnut_18.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 19,
+        "file": "1/2617_SofabordA41000-01_Walnut_19.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 20,
+        "file": "1/2617_SofabordA41000-01_Walnut_20.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 21,
+        "file": "1/2617_SofabordA41000-01_Walnut_21.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 22,
+        "file": "1/2617_SofabordA41000-01_Walnut_22.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 23,
+        "file": "1/2617_SofabordA41000-01_Walnut_23.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 24,
+        "file": "1/2617_SofabordA41000-01_Walnut_24.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 25,
+        "file": "1/2617_SofabordA41000-01_Walnut_25.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 26,
+        "file": "1/2617_SofabordA41000-01_Walnut_26.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 27,
+        "file": "1/2617_SofabordA41000-01_Walnut_27.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 28,
+        "file": "1/2617_SofabordA41000-01_Walnut_28.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 29,
+        "file": "1/2617_SofabordA41000-01_Walnut_29.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 30,
+        "file": "1/2617_SofabordA41000-01_Walnut_30.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 31,
+        "file": "1/2617_SofabordA41000-01_Walnut_31.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 32,
+        "file": "1/2617_SofabordA41000-01_Walnut_32.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 33,
+        "file": "1/2617_SofabordA41000-01_Walnut_33.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 34,
+        "file": "1/2617_SofabordA41000-01_Walnut_34.png",
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "index": 35,
+        "file": "1/2617_SofabordA41000-01_Walnut_35.png",
+        "width": 1920,
+        "height": 1920
+      }
+    ]
+  }
+}
